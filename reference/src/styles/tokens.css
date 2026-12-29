@@ -1,0 +1,43 @@
+/* Design tokens — mirrors assets/design-tokens.json (kept in sync by tests/assets-sync.test.ts). */
+:root {
+  --color-paper: #fbf8f1;
+  --color-surface: #ffffff;
+  --color-ink: #1d2b2a;
+  --color-muted: #56635f;
+  --color-primary: #1f5c4d;
+  --color-primary-strong: #174438;
+  --color-on-primary: #ffffff;
+  --color-on-primary-muted: #e2efe9;
+  --color-accent: #b4531f;
+  --color-accent-strong: #8f3d10;
+  --color-accent-soft: #f6e3d3;
+  --color-border: #ddd5c6;
+  --color-border-strong: #b9ad98;
+  --color-focus: #0b5cad;
+  --color-success: #1c6b3f;
+  --color-success-soft: #e2f0e6;
+  --color-danger: #a12b1e;
+  --color-danger-soft: #f9e2dd;
+  --color-disabled-bg: #ece7db;
+  --color-disabled-text: #4e5a55;
+  --font-display: Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Microsoft YaHei', sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --container-max: 1120px;
+  --container-pad: 20px;
+  --focus-width: 3px;
+  --focus-offset: 2px;
+  --motion-fast: 140ms;
+  --motion-base: 200ms;
+}

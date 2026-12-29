@@ -1,0 +1,74 @@
+[
+  {
+    "width": 1440,
+    "route": "home",
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "width": 1440,
+    "route": "courses",
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "width": 1440,
+    "route": "test",
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "width": 1440,
+    "route": "visit",
+    "scrollWidth": 1440,
+    "clientWidth": 1440
+  },
+  {
+    "width": 820,
+    "route": "home",
+    "scrollWidth": 820,
+    "clientWidth": 820
+  },
+  {
+    "width": 820,
+    "route": "courses",
+    "scrollWidth": 820,
+    "clientWidth": 820
+  },
+  {
+    "width": 820,
+    "route": "test",
+    "scrollWidth": 820,
+    "clientWidth": 820
+  },
+  {
+    "width": 820,
+    "route": "visit",
+    "scrollWidth": 820,
+    "clientWidth": 820
+  },
+  {
+    "width": 390,
+    "route": "home",
+    "scrollWidth": 390,
+    "clientWidth": 390
+  },
+  {
+    "width": 390,
+    "route": "courses",
+    "scrollWidth": 390,
+    "clientWidth": 390
+  },
+  {
+    "width": 390,
+    "route": "test",
+    "scrollWidth": 390,
+    "clientWidth": 390
+  },
+  {
+    "width": 390,
+    "route": "visit",
+    "scrollWidth": 390,
+    "clientWidth": 390
+  }
+]

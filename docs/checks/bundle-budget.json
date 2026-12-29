@@ -1,0 +1,18 @@
+{
+  "gzipLimitBytes": 133120,
+  "gzipTotalBytes": 55305,
+  "gzipKb": 54.01,
+  "files": [
+    {
+      "file": "assets/index-Cdacw0HM.js",
+      "rawBytes": 156990,
+      "gzipBytes": 55305
+    }
+  ],
+  "frameworkMarkersFound": [],
+  "runtimeDependencies": [
+    "backbone",
+    "jquery",
+    "underscore"
+  ]
+}

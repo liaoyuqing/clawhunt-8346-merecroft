@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" role="img" aria-labelledby="title desc">
+  <title id="title">Merecroft Language School</title>
+  <desc id="desc">圆形校徽与 Merecroft Language School 字标</desc>
+  <rect width="240" height="56" fill="#ffffff"/>
+  <circle cx="28" cy="28" r="24" fill="#1f5c4d"/>
+  <path d="M15 30c5-3 9-3 13-1v9c-4-2-8-2-13 1zM41 30c-5-3-9-3-13-1v9c4-2 8-2 13 1z" fill="#ffffff"/>
+  <path d="M28 29v10" stroke="#f6e3d3" stroke-width="2" stroke-linecap="round"/>
+  <text x="62" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#1d2b2a">Merecroft</text>
+  <text x="62" y="42" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.6" fill="#56635f">LANGUAGE SCHOOL</text>
+</svg>

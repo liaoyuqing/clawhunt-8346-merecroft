@@ -1,0 +1,9 @@
+{
+  "lines": [
+    "home: h1=1 sequence=1,2,2,3,3,3,3,2,3,3,3,2",
+    "courses: h1=1 sequence=1,2,3,3,3,3,2",
+    "test: h1=1 sequence=1",
+    "visit: h1=1 sequence=1,2,2,2,2"
+  ],
+  "issues": []
+}

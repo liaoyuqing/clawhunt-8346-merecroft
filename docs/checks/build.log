@@ -1,0 +1,15 @@
+
+> merecroft-reference@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 186 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   2.45 kB │ gzip:  1.18 kB
+dist/assets/index-C2q8cPUf.css   13.80 kB │ gzip:  3.28 kB
+dist/assets/index-Cdacw0HM.js   156.99 kB │ gzip: 55.40 kB
+✓ built in 1.85s
+
+npm warn Unknown env config "minimum-release-age". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.

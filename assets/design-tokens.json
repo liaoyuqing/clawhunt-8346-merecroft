@@ -1,0 +1,76 @@
+{
+  "name": "Merecroft design tokens",
+  "version": "1.0.0",
+  "color": {
+    "paper": "#fbf8f1",
+    "surface": "#ffffff",
+    "ink": "#1d2b2a",
+    "muted": "#56635f",
+    "primary": "#1f5c4d",
+    "primaryStrong": "#174438",
+    "onPrimary": "#ffffff",
+    "onPrimaryMuted": "#e2efe9",
+    "accent": "#b4531f",
+    "accentStrong": "#8f3d10",
+    "accentSoft": "#f6e3d3",
+    "border": "#ddd5c6",
+    "borderStrong": "#b9ad98",
+    "focus": "#0b5cad",
+    "success": "#1c6b3f",
+    "successSoft": "#e2f0e6",
+    "danger": "#a12b1e",
+    "dangerSoft": "#f9e2dd",
+    "disabledBg": "#ece7db",
+    "disabledText": "#4e5a55"
+  },
+  "font": {
+    "display": "Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif",
+    "body": "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Microsoft YaHei', sans-serif"
+  },
+  "fontSize": {
+    "xs": "0.875rem",
+    "sm": "0.9375rem",
+    "base": "1rem",
+    "lg": "1.125rem",
+    "xl": "1.375rem",
+    "2xl": "1.75rem",
+    "3xl": "2.25rem",
+    "4xl": "2.75rem"
+  },
+  "space": {
+    "1": "4px",
+    "2": "8px",
+    "3": "12px",
+    "4": "16px",
+    "5": "24px",
+    "6": "32px",
+    "7": "48px",
+    "8": "64px"
+  },
+  "radius": {
+    "sm": "6px",
+    "md": "10px",
+    "lg": "16px",
+    "pill": "999px"
+  },
+  "container": {
+    "maxWidth": "1120px",
+    "padding": "20px"
+  },
+  "breakpoints": {
+    "sm": "560px",
+    "md": "820px",
+    "lg": "1100px"
+  },
+  "focusRing": {
+    "width": "3px",
+    "style": "solid",
+    "offset": "2px",
+    "color": "#0b5cad"
+  },
+  "motion": {
+    "fast": "140ms",
+    "base": "200ms",
+    "easing": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+  }
+}

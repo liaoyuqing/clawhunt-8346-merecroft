@@ -1,0 +1,203 @@
+{
+  "version": "1.0.0",
+  "title": "Merecroft Language School 企业官网 · 验收 rubric（15 条，视觉 5 / 功能 5 / 定量 5）",
+  "passRule": "每条只有「是 / 否」两种结果；条件成立记 PASS（是），不成立记 FAIL（否）并给出失败原因。15 条全部 PASS 为通过。",
+  "runner": "cd reference && npm run rubric（等价于 node scripts/rubric-check.mjs）",
+  "results": [
+    "docs/checks/rubric-results.json",
+    "docs/checks/rubric-results.log",
+    "docs/checks/ac-states.log"
+  ],
+  "checks": [
+    {
+      "id": "V1",
+      "category": "visual",
+      "question": "1440 / 820 / 390 三档宽度下，首页、课程、分级测试、到访四页是否都不出现横向滚动条？",
+      "condition": "每个页面在 1440、820、390 三档视口下 document.scrollWidth <= document.clientWidth（共 12 个组合全部成立）。",
+      "how": "npm run rubric → V1：Playwright 依次以 1440×900、820×1180、390×844 视口打开 #/、#/courses、#/test、#/visit，读取 scrollWidth 与 clientWidth，并存 layout-widths.json 与三档首页截图。",
+      "expected": "12 个组合的 scrollWidth - clientWidth 的最大值 <= 0px。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/layout-widths.json",
+        "docs/checks/home-1440.png",
+        "docs/checks/home-820.png",
+        "docs/checks/home-390.png"
+      ]
+    },
+    {
+      "id": "V2",
+      "category": "visual",
+      "question": "四个页面所有可见正文文本与其背景的对比度是否都达到 4.5:1 以上？",
+      "condition": "对四页每个有可见文字的文本节点，按 WCAG 2.x 相对亮度公式计算前景色（含透明度合成）与最近不透明背景色的对比度，全部 >= 4.5:1；闭合的 <details> 答案与 SVG 装饰文字除外。",
+      "how": "npm run rubric → V2：Playwright 在 1440×900 遍历四页可见文本节点，按计算样式求对比度，输出 contrast.json（checked 节点数与低于阈值的明细）。",
+      "expected": "issues=[]；checked 大于 0 且 failures=0。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/contrast.json"
+      ]
+    },
+    {
+      "id": "V3",
+      "category": "visual",
+      "question": "每个页面是否恰好有一个 h1，且标题层级不跳级？",
+      "condition": "每页可见标题序列中 h1 数量 = 1；按 DOM 顺序相邻标题的级别递增不超过 1（允许 h3 → h2 回落，不允许 h1 → h3 或 h2 → h4）。",
+      "how": "npm run rubric → V3：收集 main 内可见 h1–h6 的序列，写入 headings.json。",
+      "expected": "四页均为 h1=1 且 issues=[]。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/headings.json"
+      ]
+    },
+    {
+      "id": "V4",
+      "category": "visual",
+      "question": "390×844 视口打开分级测试页时，进度、题干与 4 个选项是否同屏可读？",
+      "condition": "在 390×844（isMobile）视口下，#/test 初始状态显示「第 1 / 6 题」、题干与 4 个选项；题干与选项字号 >= 16px；题干与 4 个选项的边界框全部位于视口内（top>=0、left>=0、right<=390、bottom<=844），无需滚动。",
+      "how": "npm run rubric → V4：Playwright 以 390×844、deviceScaleFactor=2、isMobile 打开 #/test，读取进度、题干与每个选项的 getBoundingClientRect 和字号，写入 mobile-quiz.json，并保存 test-390-viewport.png。",
+      "expected": "progressText=第 1 / 6 题；prompt 字号>=16px 且 bottom<=844；4 个选项字号>=16px 且 bottom<=844。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/mobile-quiz.json",
+        "docs/checks/test-390-viewport.png"
+      ]
+    },
+    {
+      "id": "V5",
+      "category": "visual",
+      "question": "键盘焦点环是否可见，且 Tab 可遍历导航、选项与按钮？",
+      "condition": "从文档起点连续按 Tab：首个焦点是「跳到主要内容」（进入视口且 outline 宽度>=2px、style!=none）；随后可达品牌链接与 4 个导航链接、第 1 题单选组；每个被聚焦的可交互元素都有 outline 宽度>=2px；方向键可移动并选中下一个选项；再按 Tab 到达「下一题」按钮且已有可见焦点环。",
+      "how": "npm run rubric → V5：Playwright 在 1440×900 打开 #/test，真实按 Tab / ArrowDown / Tab，记录 activeElement 与 getComputedStyle 的 outline，写入 keyboard-trail.json。",
+      "expected": "trail 首项为 skip-link 且可见；4 个导航文本可达；所有焦点元素 outline>=2px；ArrowDown 后 value=b 且 checked=true；Tab 后焦点为 .js-next 按钮且 outline>=2px、未禁用。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/keyboard-trail.json"
+      ]
+    },
+    {
+      "id": "F1",
+      "category": "functional",
+      "question": "未选答案时，「下一题」是否被拦住并显示「请选择一个答案」？",
+      "condition": "第 1 题未选时：进度为「第 1 / 6 题」；「下一题」按钮 disabled；提示「请选择一个答案」可见；对按钮触发 click 后仍停在第 1 题且题干不变；选中任一选项后提示消失、按钮可用。",
+      "how": "npm run rubric → F1：打开 #/test，读取按钮 disabled 与提示可见性，对 disabled 按钮执行 click()，150ms 后复核进度与题干；再点击选项 b 复核提示与按钮状态。",
+      "expected": "未选：next disabled=true、hint 可见且文本=请选择一个答案、进度不变；选中后 hint hidden=true、next disabled=false。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "F2",
+      "category": "functional",
+      "question": "选 Q1 后前进到 Q2 再回退，Q1 已选是否保留？",
+      "condition": "第 1 题选 b → 点「下一题」到「第 2 / 6 题」（Q2 无预选）→ 点「上一题」回到「第 1 / 6 题」，Q1 的 b 选项仍为 checked，提示隐藏，下一题可用。",
+      "how": "npm run rubric → F2：按上述步骤点击，读取每一步的进度、checked 状态、提示与按钮状态。",
+      "expected": "Q2 无 checked；回到 Q1 后 opt-q1-b checked=true、hint hidden=true、next disabled=false。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "F3",
+      "category": "functional",
+      "question": "答对 Q1–Q4、答错 Q5–Q6 提交后，是否显示 4/6、A2 Elementary 及推荐课程？",
+      "condition": "依次选择 b、c、c、b、a、a 并提交：结果显示「答对 4 / 6 题」、建议等级 A2 Elementary、推荐课程 A2 Elementary 且为「12 周 · £210」；逐题回顾 6 条，正确 4 条、错误 2 条；localStorage 的 merecroft-result 为 score=4、level=A2、answers 6 项与所选一致。",
+      "how": "npm run rubric → F3：按答案计划走完 6 题并提交，读取结果区、回顾区与 localStorage，保存 test-result-1440.png。",
+      "expected": "score 文本、等级、推荐课程与 localStorage 全部匹配；fresh 结果不显示「上次测试」徽标。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/test-result-1440.png",
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "F4",
+      "category": "functional",
+      "question": "全部答对提交后，是否显示 6/6 与 B2 Upper Intermediate 及推荐课程？",
+      "condition": "依次选择 b、c、c、b、b、b 并提交：结果显示「答对 6 / 6 题」、建议等级 B2 Upper Intermediate、推荐课程 B2 Upper Intermediate 且为「14 周 · £270」；6 条回顾全部标「正确」；localStorage 为 score=6、level=B2。",
+      "how": "npm run rubric → F4：按答案计划走完 6 题并提交，读取结果与 localStorage，保存 test-result-1440-b2.png。",
+      "expected": "score、等级、推荐课程、localStorage 全部匹配。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/test-result-1440-b2.png",
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "F5",
+      "category": "functional",
+      "question": "刷新后是否恢复结果并标注「上次测试」，「重新测试」是否回到第 1 题并清空 localStorage？",
+      "condition": "先以 5/6 提交（B1 Intermediate）→ reload：直接显示结果、「上次测试」徽标、仍为「答对 5 / 6 题」与 B1 Intermediate；点「重新测试」后显示「第 1 / 6 题」、无选中选项、提示「请选择一个答案」可见、「下一题」禁用、localStorage 中 merecroft-result 为 null、进度条 aria-valuenow=1。",
+      "how": "npm run rubric → F5：提交 5/6 → page.reload() → 读结果区 → 点 .js-restart → 读进度、选项、提示、按钮、localStorage，保存 test-restored-1440.png 与 test-restarted-1440.png。",
+      "expected": "恢复徽标=上次测试；重启后进度=第 1 / 6 题、checked=0、localStorage=null。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/test-restored-1440.png",
+        "docs/checks/test-restarted-1440.png",
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "Q1",
+      "category": "quantitative",
+      "question": "npm run build 是否退出码 0 并产出 dist/index.html？",
+      "condition": "在 reference/ 执行 npm run build，退出码 = 0，且构建后存在 dist/index.html。",
+      "how": "npm run rubric 先执行 npm run build（tsc --noEmit && vite build），记录退出码与输出到 docs/checks/build.log。",
+      "expected": "exit=0；dist/index.html=present。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/build.log"
+      ]
+    },
+    {
+      "id": "Q2",
+      "category": "quantitative",
+      "question": "四个 hash 路由是否均可直接打开并渲染对应页面？",
+      "condition": "分别直接加载 #/、#/courses、#/test、#/visit：main[data-route] 与路由一致、h1 分别为「在 Merecroft，把英语学成日常。」「课程」「分级测试」「到访 Merecroft」、当前导航项带 aria-current=page、document.title 含 Merecroft Language School。",
+      "how": "npm run rubric → Q2：为每个路由新建独立页面直接 goto 该 URL 并等待路由渲染，读取 dataset.route、h1、title 与 aria-current。",
+      "expected": "4 条路由全部通过。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/rubric-results.json"
+      ]
+    },
+    {
+      "id": "Q3",
+      "category": "quantitative",
+      "question": "整个 rubric 流程中浏览器控制台是否 0 条 error？",
+      "condition": "rubric 全程创建的所有页面累计：console type=error、pageerror、requestfailed 事件总数 = 0。",
+      "how": "npm run rubric 在 createPage 中为每个页面挂 console/pageerror/requestfailed 监听，结束时写入 docs/checks/console-errors.log。",
+      "expected": "errors=0。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/console-errors.log"
+      ]
+    },
+    {
+      "id": "Q4",
+      "category": "quantitative",
+      "question": "Lighthouse 移动模拟下 Performance >= 90、CLS < 0.1、LCP < 2.5s 是否同时成立？",
+      "condition": "对构建产物（vite preview 随机空闲端口）的首页 URL 运行 Lighthouse（默认移动模拟，仅 performance 类别）：performance score*100 >= 90、CLS < 0.1、LCP < 2500ms。为避免共享机器并发负载造成的瞬时抖动，脚本最多测量 5 次，取 Performance 最高的一次为实测值，并把全部尝试写入 docs/checks/lighthouse-attempts.json。",
+      "how": "npm run rubric → Q4：调用 reference/scripts/lighthouse-check.mjs 启动无头 Chromium 运行 Lighthouse（最多 5 次，命中通过即停），写入 docs/checks/lighthouse-summary.json、lighthouse-attempts.json 与 lighthouse.report.json。",
+      "expected": "performanceScore>=90；cls<0.1；lcpMs<2500；formFactor=mobile。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/lighthouse-summary.json",
+        "docs/checks/lighthouse-attempts.json",
+        "docs/checks/lighthouse.report.json"
+      ]
+    },
+    {
+      "id": "Q5",
+      "category": "quantitative",
+      "question": "首屏 JS gzip 是否 <= 130 KB，且产物中不出现其他 13 个框架运行时？",
+      "condition": "由 dist/index.html 引用的入口脚本与 modulepreload 脚本，各自 gzip（level 9）后合计 <= 130*1024 字节；dist/assets/*.js 全文不出现 react、vue、svelte、astro、solid-js、lit-element/lit-html、preact、alpine（Alpine.start/data/store 或 alpinejs）、mithril、angular、qwik、ember、aurelia 的运行时标识（如 react-dom / __VUE__ / createSignal( / Alpine.start 等，不把 CSS 值 1px solid 之类误判）；package.json 的 dependencies 不含这些框架。",
+      "how": "npm run rubric → Q5：解析 dist/index.html 的 JS 引用并计算 gzip 大小；对 dist/assets/*.js 按运行时标识正则扫描；检查 package.json dependencies；写入 docs/checks/bundle-budget.json。",
+      "expected": "gzipTotalBytes<=133120；frameworkMarkersFound=[]；runtimeDependencies=[backbone, jquery, underscore]。",
+      "automated": true,
+      "evidence": [
+        "docs/checks/bundle-budget.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+CC0 1.0 Universal — Public Domain Dedication
+
+To the extent possible under law, CedarWorks has waived all copyright and
+related or neighboring rights to the assets, data, documentation and rubric
+in this repository (see PROVENANCE.md for the file-by-file scope) under
+CC0 1.0 Universal.
+
+You can copy, modify, distribute and perform the work, even for commercial
+purposes, all without asking permission. The work is provided "as is",
+without warranties of any kind.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Human-readable summary: https://creativecommons.org/publicdomain/zero/1.0/
+
+Scope: everything in this repository except code under reference/src,
+reference/scripts, reference/tests, reference/index.html, reference/*.ts,
+reference/package.json and reference/package-lock.json, which are MIT
+licensed (see LICENSE).

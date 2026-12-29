@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1180" viewBox="0 0 820 1180" role="img" aria-labelledby="t d">
+  <title id="t">参考图：Merecroft 首页 820px 平板版</title>
+  <desc id="d">页头品牌与四项导航；主标题、导语、两个按钮与插画卡；课程卡改为两列两行；底部为行动横幅与页脚。</desc>
+  <rect width="820" height="1180" fill="#fbf8f1"/>
+  <rect width="820" height="72" fill="#ffffff"/>
+  <line x1="0" y1="72.5" x2="820" y2="72.5" stroke="#ddd5c6"/>
+  <circle cx="44" cy="36" r="18" fill="#1f5c4d"/>
+  <path d="M33.5 39.5c3.6-2.2 6.6-2.2 9.8-.7v6.6c-3.2-1.5-6.2-1.5-9.8.7zM54.5 39.5c-3.6-2.2-6.6-2.2-9.8-.7v6.6c3.2-1.5 6.2-1.5 9.8.7z" fill="#ffffff"/>
+  <text x="72" y="39" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="20" fill="#1d2b2a">Merecroft</text>
+  <text x="73" y="53" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="7.5" letter-spacing="1.6" fill="#56635f">LANGUAGE SCHOOL</text>
+  <g font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" fill="#1d2b2a">
+    <text x="462" y="41" font-weight="700" fill="#1f5c4d">首页</text>
+    <rect x="462" y="49" width="28" height="3" rx="1.5" fill="#b4531f"/>
+    <text x="530" y="41">课程</text>
+    <text x="598" y="41">分级测试</text>
+    <text x="708" y="41">到访</text>
+  </g>
+  <text x="44" y="122" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="11" letter-spacing="1.5" fill="#b4531f">MERECROFT LANGUAGE SCHOOL · 成人英语小班</text>
+  <text x="44" y="180" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="42" fill="#1d2b2a">在 Merecroft，</text>
+  <text x="44" y="234" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="42" fill="#1d2b2a">把英语学成日常。</text>
+  <g font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="15.5" fill="#56635f">
+    <text x="44" y="272">四个 CEFR 等级、14 周以内的系统课程，</text>
+    <text x="44" y="296">小班教学与 6 题分级测试，</text>
+    <text x="44" y="320">帮你从第一句问候走到自信表达。</text>
+  </g>
+  <rect x="44" y="346" width="176" height="48" rx="10" fill="#1f5c4d"/>
+  <text x="132" y="376" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#ffffff">参加分级测试</text>
+  <rect x="236" y="346" width="140" height="48" rx="10" fill="#ffffff" stroke="#b9ad98"/>
+  <text x="306" y="376" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="15" font-weight="600" fill="#1d2b2a">查看课程</text>
+  <g font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="28" fill="#1f5c4d">
+    <text x="44" y="448">4</text><text x="168" y="448">6</text><text x="292" y="448">8</text>
+  </g>
+  <g font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12.5" fill="#56635f">
+    <text x="66" y="448">个等级</text><text x="190" y="448">道分级题</text><text x="314" y="448">人小班</text>
+  </g>
+  <!-- illustration card -->
+  <rect x="470" y="100" width="310" height="330" rx="20" fill="#ffffff" stroke="#ddd5c6"/>
+  <circle cx="612" cy="236" r="92" fill="#e8f0ea"/>
+  <circle cx="700" cy="166" r="30" fill="#f6e3d3"/>
+  <text x="552" y="268" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="82" fill="#1f5c4d">Aa</text>
+  <rect x="634" y="258" width="112" height="42" rx="21" fill="#1f5c4d"/>
+  <text x="690" y="286" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="19" fill="#ffffff">Hello!</text>
+  <text x="494" y="378" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="18" fill="#1d2b2a">找到你的起点</text>
+  <text x="494" y="400" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">6 道单选题 · 约 5 分钟</text>
+  <!-- courses 2x2 -->
+  <text x="44" y="506" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="26" fill="#1d2b2a">课程概览</text>
+  <text x="776" y="504" text-anchor="end" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" fill="#1f5c4d">查看全部课程 →</text>
+  <rect x="44" y="532" width="352" height="178" rx="16" fill="#ffffff" stroke="#ddd5c6"/>
+  <rect x="62" y="550" width="46" height="24" rx="12" fill="#e2f0e6"/>
+  <text x="85" y="567" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#1f5c4d">A1</text>
+  <text x="62" y="604" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="19" fill="#1d2b2a">A1 Starter</text>
+  <text x="62" y="628" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#b4531f">10 周 · £180</text>
+  <text x="62" y="650" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">周一、周三 09:30–11:00</text>
+  <text x="62" y="674" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">从问候、自我介绍到购物点餐…</text>
+  <text x="62" y="692" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">小班 8 人 · 固定时段</text>
+  <rect x="416" y="532" width="352" height="178" rx="16" fill="#ffffff" stroke="#ddd5c6"/>
+  <rect x="434" y="550" width="46" height="24" rx="12" fill="#e2f0e6"/>
+  <text x="457" y="567" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#1f5c4d">A2</text>
+  <text x="434" y="604" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="19" fill="#1d2b2a">A2 Elementary</text>
+  <text x="434" y="628" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#b4531f">12 周 · £210</text>
+  <text x="434" y="650" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">周一、周三 18:00–19:30</text>
+  <text x="434" y="674" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">用完整句子讲述过去与计划…</text>
+  <text x="434" y="692" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">小班 8 人 · 固定时段</text>
+  <rect x="44" y="726" width="352" height="178" rx="16" fill="#ffffff" stroke="#ddd5c6"/>
+  <rect x="62" y="744" width="46" height="24" rx="12" fill="#e2f0e6"/>
+  <text x="85" y="761" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#1f5c4d">B1</text>
+  <text x="62" y="798" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="19" fill="#1d2b2a">B1 Intermediate</text>
+  <text x="62" y="822" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#b4531f">12 周 · £240</text>
+  <text x="62" y="844" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">周二、周四 18:00–19:30</text>
+  <text x="62" y="868" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">讨论熟悉的话题，清楚表达观点…</text>
+  <text x="62" y="886" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">小班 8 人 · 固定时段</text>
+  <rect x="416" y="726" width="352" height="178" rx="16" fill="#ffffff" stroke="#ddd5c6"/>
+  <rect x="434" y="744" width="46" height="24" rx="12" fill="#e2f0e6"/>
+  <text x="457" y="761" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" font-weight="700" fill="#1f5c4d">B2</text>
+  <text x="434" y="798" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="19" fill="#1d2b2a">B2 Upper Intermediate</text>
+  <text x="434" y="822" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13.5" font-weight="700" fill="#b4531f">14 周 · £270</text>
+  <text x="434" y="844" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">周二、周四 19:45–21:15</text>
+  <text x="434" y="868" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">在学术与职业场景中自如表达…</text>
+  <text x="434" y="886" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">小班 8 人 · 固定时段</text>
+  <!-- CTA banner -->
+  <rect x="44" y="940" width="732" height="132" rx="18" fill="#1f5c4d"/>
+  <text x="76" y="990" font-family="Georgia, 'Times New Roman', 'Songti SC', 'Noto Serif CJK SC', serif" font-size="25" fill="#ffffff">先测一测你的起点</text>
+  <text x="76" y="1020" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="13.5" fill="#e2efe9">6 道单选题，约 5 分钟；提交后立即看到建议等级与推荐课程。</text>
+  <rect x="620" y="978" width="136" height="46" rx="10" fill="#ffffff"/>
+  <text x="688" y="1007" text-anchor="middle" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="14" font-weight="600" fill="#1f5c4d">开始分级测试</text>
+  <line x1="44" y1="1112" x2="776" y2="1112" stroke="#ddd5c6"/>
+  <text x="44" y="1142" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">Merecroft Language School · 虚构示例品牌，仅用于前端课程与评测</text>
+  <text x="776" y="1142" text-anchor="end" font-family="system-ui, 'Segoe UI', Arial, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif" font-size="12" fill="#56635f">首页 · 课程 · 分级测试 · 到访</text>
+</svg>

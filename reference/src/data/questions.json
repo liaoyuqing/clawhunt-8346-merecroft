@@ -1,0 +1,156 @@
+{
+  "version": "1.0.0",
+  "instructions": "每题只有一个正确答案，请选择最合适的一项。",
+  "questions": [
+    {
+      "id": "q1",
+      "topic": "名词辨析",
+      "prompt": "I need some ______ about the evening course before I register.",
+      "options": [
+        {
+          "key": "a",
+          "text": "advices"
+        },
+        {
+          "key": "b",
+          "text": "advice"
+        },
+        {
+          "key": "c",
+          "text": "an advice"
+        },
+        {
+          "key": "d",
+          "text": "advise"
+        }
+      ],
+      "answer": "b",
+      "explanation": "advice 是不可数名词，不能加 a/an 或 -s；advise 是动词。"
+    },
+    {
+      "id": "q2",
+      "topic": "一般过去时",
+      "prompt": "We ______ the placement test yesterday afternoon.",
+      "options": [
+        {
+          "key": "a",
+          "text": "take"
+        },
+        {
+          "key": "b",
+          "text": "takes"
+        },
+        {
+          "key": "c",
+          "text": "took"
+        },
+        {
+          "key": "d",
+          "text": "have taken"
+        }
+      ],
+      "answer": "c",
+      "explanation": "yesterday afternoon 是明确的过去时间，用一般过去时 took。"
+    },
+    {
+      "id": "q3",
+      "topic": "现在完成时",
+      "prompt": "She ______ in Merecroft since 2021.",
+      "options": [
+        {
+          "key": "a",
+          "text": "lives"
+        },
+        {
+          "key": "b",
+          "text": "lived"
+        },
+        {
+          "key": "c",
+          "text": "has lived"
+        },
+        {
+          "key": "d",
+          "text": "is living"
+        }
+      ],
+      "answer": "c",
+      "explanation": "since 加时间点与现在完成时连用，表示从过去持续到现在。"
+    },
+    {
+      "id": "q4",
+      "topic": "between / among",
+      "prompt": "The new library is ______ the café and the station.",
+      "options": [
+        {
+          "key": "a",
+          "text": "among"
+        },
+        {
+          "key": "b",
+          "text": "between"
+        },
+        {
+          "key": "c",
+          "text": "across"
+        },
+        {
+          "key": "d",
+          "text": "through"
+        }
+      ],
+      "answer": "b",
+      "explanation": "between 用于两者之间（the café and the station），among 用于三者及以上。"
+    },
+    {
+      "id": "q5",
+      "topic": "第二条件句",
+      "prompt": "If I ______ more free time, I would join the evening debate club.",
+      "options": [
+        {
+          "key": "a",
+          "text": "have"
+        },
+        {
+          "key": "b",
+          "text": "had"
+        },
+        {
+          "key": "c",
+          "text": "will have"
+        },
+        {
+          "key": "d",
+          "text": "would have"
+        }
+      ],
+      "answer": "b",
+      "explanation": "第二条件句表示与现在事实相反：If 加过去式，主句用 would 加动词原形。"
+    },
+    {
+      "id": "q6",
+      "topic": "被动语态",
+      "prompt": "The result emails ______ to every student tomorrow morning.",
+      "options": [
+        {
+          "key": "a",
+          "text": "will send"
+        },
+        {
+          "key": "b",
+          "text": "will be sent"
+        },
+        {
+          "key": "c",
+          "text": "are sending"
+        },
+        {
+          "key": "d",
+          "text": "sent"
+        }
+      ],
+      "answer": "b",
+      "explanation": "邮件是“被发送”的，时间又是 tomorrow morning，用 will be 加过去分词。"
+    }
+  ]
+}

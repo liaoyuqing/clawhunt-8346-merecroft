@@ -1,0 +1,75 @@
+{
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "progressText": "第 1 / 6 题",
+  "progressRect": {
+    "top": 262.7,
+    "bottom": 286.7,
+    "left": 37,
+    "right": 353,
+    "width": 316,
+    "height": 24
+  },
+  "promptText": "I need some ______ about the evening course befo",
+  "promptRect": {
+    "top": 342.5,
+    "bottom": 391.8,
+    "left": 37,
+    "right": 353,
+    "width": 316,
+    "height": 49.3
+  },
+  "promptFontSize": 17,
+  "options": [
+    {
+      "label": "A. advices",
+      "rect": {
+        "top": 403.8,
+        "bottom": 449.8,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 46
+      },
+      "fontSize": 16
+    },
+    {
+      "label": "B. advice",
+      "rect": {
+        "top": 457.8,
+        "bottom": 503.8,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 46
+      },
+      "fontSize": 16
+    },
+    {
+      "label": "C. an advice",
+      "rect": {
+        "top": 511.8,
+        "bottom": 557.8,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 46
+      },
+      "fontSize": 16
+    },
+    {
+      "label": "D. advise",
+      "rect": {
+        "top": 565.8,
+        "bottom": 611.8,
+        "left": 37,
+        "right": 353,
+        "width": 316,
+        "height": 46
+      },
+      "fontSize": 16
+    }
+  ]
+}

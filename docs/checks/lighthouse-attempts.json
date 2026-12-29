@@ -1,0 +1,12 @@
+[
+  {
+    "url": "http://127.0.0.1:42104/",
+    "lighthouseVersion": "13.9.1",
+    "fetchTime": "2026-12-29T11:54:16.135Z",
+    "formFactor": "mobile",
+    "performanceScore": 98,
+    "lcpMs": 1614,
+    "cls": 0,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36"
+  }
+]

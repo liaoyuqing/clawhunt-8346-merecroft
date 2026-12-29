@@ -1,0 +1,121 @@
+{
+  "trail": [
+    {
+      "tag": "A",
+      "id": "skip-link",
+      "cls": "skip-link",
+      "text": "跳到主要内容",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 0,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "brand",
+      "text": "Merecroft Language Schoo",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 12,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "首页",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 12.5,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "课程",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 12.5,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "分级测试",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 12.5,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "id": "",
+      "cls": "",
+      "text": "到访",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 12.5,
+      "checked": false,
+      "value": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "id": "opt-q1-a",
+      "cls": "",
+      "text": "",
+      "outlineWidth": 3,
+      "outlineStyle": "solid",
+      "visible": true,
+      "top": 389.8,
+      "checked": false,
+      "value": "a",
+      "disabled": false
+    }
+  ],
+  "afterArrow": {
+    "tag": "INPUT",
+    "id": "opt-q1-b",
+    "cls": "",
+    "text": "",
+    "outlineWidth": 3,
+    "outlineStyle": "solid",
+    "visible": true,
+    "top": 443.8,
+    "checked": true,
+    "value": "b",
+    "disabled": false
+  },
+  "afterTab": {
+    "tag": "BUTTON",
+    "id": "",
+    "cls": "btn btn-primary js-next",
+    "text": "下一题",
+    "outlineWidth": 3,
+    "outlineStyle": "solid",
+    "visible": true,
+    "top": 622.8,
+    "checked": false,
+    "value": "",
+    "disabled": false
+  }
+}

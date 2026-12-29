@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "currency": "GBP",
+  "currencySymbol": "£",
+  "items": [
+    {
+      "id": "a1",
+      "level": "A1",
+      "name": "A1 Starter",
+      "weeks": 10,
+      "price": 180,
+      "schedule": "周一、周三 09:30–11:00",
+      "summary": "从问候、自我介绍到购物点餐，打好开口说英语的第一步。",
+      "topics": [
+        "日常问候与自我介绍",
+        "数字、时间与购物",
+        "点餐与问路"
+      ]
+    },
+    {
+      "id": "a2",
+      "level": "A2",
+      "name": "A2 Elementary",
+      "weeks": 12,
+      "price": 210,
+      "schedule": "周一、周三 18:00–19:30",
+      "summary": "用完整句子讲述过去与计划，应对旅行、邮件和短消息。",
+      "topics": [
+        "过去时叙述日常经历",
+        "旅行与住宿沟通",
+        "邮件与即时消息"
+      ]
+    },
+    {
+      "id": "b1",
+      "level": "B1",
+      "name": "B1 Intermediate",
+      "weeks": 12,
+      "price": 240,
+      "schedule": "周二、周四 18:00–19:30",
+      "summary": "讨论熟悉的话题，清楚表达观点，读懂工作与生活类长文。",
+      "topics": [
+        "表达观点与理由",
+        "工作场景讨论",
+        "长文阅读与复述"
+      ]
+    },
+    {
+      "id": "b2",
+      "level": "B2",
+      "name": "B2 Upper Intermediate",
+      "weeks": 14,
+      "price": 270,
+      "schedule": "周二、周四 19:45–21:15",
+      "summary": "在学术与职业场景中自如表达，参与辩论并完成结构化写作。",
+      "topics": [
+        "辩论与即兴演讲",
+        "学术与职业写作",
+        "复杂文本精读"
+      ]
+    }
+  ]
+}

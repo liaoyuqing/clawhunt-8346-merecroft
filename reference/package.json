@@ -1,0 +1,36 @@
+{
+  "name": "merecroft-reference",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Merecroft Language School 企业官网参考成品（Vite + Backbone.js 1.6 + TypeScript）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "rubric": "node scripts/rubric-check.mjs",
+    "lighthouse": "node scripts/lighthouse-check.mjs"
+  },
+  "dependencies": {
+    "backbone": "1.6.0",
+    "jquery": "3.7.1",
+    "underscore": "1.13.9"
+  },
+  "devDependencies": {
+    "@types/backbone": "1.4.23",
+    "@types/jquery": "3.5.33",
+    "@types/underscore": "1.13.0",
+    "chrome-launcher": "1.2.0",
+    "jsdom": "31.3.0",
+    "lighthouse": "13.9.1",
+    "playwright-core": "1.66.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}
