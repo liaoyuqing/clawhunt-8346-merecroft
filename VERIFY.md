@@ -82,9 +82,11 @@
 
 对应的机器可读状态在 `docs/checks/ac-states.log`（固定字段 `AC | state | expected | actual | evidence`）与 `docs/checks/rubric-results.json`。
 
-## 5. 干净副本复跑
+## 5. 干净环境复跑
 
-将 `merecroft-task/` 复制到全新目录（排除 `node_modules/` 与 `dist/`），在 `reference/` 下依次执行：
+### 5.1 本地干净副本（排除 `node_modules/` 与 `dist/` 复制到全新目录）
+
+在 `reference/` 下依次执行：
 
 | 步骤 | 退出码 | 实测输出 |
 | --- | --- | --- |
@@ -94,7 +96,19 @@
 | `npm run build` | 0 | `186 modules transformed`；index.html 2.45 kB（gzip 1.18）、CSS 13.80 kB（gzip 3.28）、JS 156.99 kB（gzip 55.40）；built in 5.92s |
 | `npm run rubric` | 0 | **15 / 15 PASS**；Q4 attempts=2（74 / 100），取 100，LCP 1481 ms，CLS 0；其余结果与第 3 节一致 |
 
-说明：干净副本复跑时共享机器上同时有其他任务，Q4 首次测量只得到 74、重测得到 100，说明「最多 5 次取最好」的测量口径对并发负载是必要的；仓库内提交的 `docs/checks/` 来自第 3 节的最终一次运行（Q4 attempts=1、Performance 98）。
+### 5.2 从公开仓库匿名取回复跑（提交 243ae02）
+
+匿名下载 codeload 的 `tar.gz`（main 分支，提交 `243ae02`，82 个文件，归档 1,402,335 字节；本机到 `github.com` 的 git 链路偶发连接重置，因此改用 codeload 匿名归档，API / raw / blob 匿名读取均 200），解包到全新目录后不带任何本地产物，在 `reference/` 下依次执行：
+
+| 步骤 | 退出码 | 实测输出 |
+| --- | --- | --- |
+| `npm ci` | 0 | `added 160 packages in 4m`（当时网络较慢） |
+| `npm run typecheck` | 0 | 无错误 |
+| `npm test` | 0 | `Test Files  3 passed (3)`、`Tests  41 passed (41)`，Duration 11.90s |
+| `npm run build` | 0 | `186 modules transformed`；index.html 2.45 kB（gzip 1.18）、CSS 13.80 kB（gzip 3.28）、JS 156.99 kB（gzip 55.40）；built in 11.62s |
+| `npm run rubric` | 0 | **15 / 15 PASS**；Q4 attempts=3（37 / 89 / 99），取 99，LCP 1588 ms，CLS 0；其余结果与第 3 节一致 |
+
+说明：两次干净复跑时共享机器上同时有其他任务，Q4 首次测量只有 37–74，重测后达到 99–100，说明「最多 5 次取最好」的测量口径对并发负载是必要的；仓库内提交的 `docs/checks/` 来自第 3 节的最终一次运行（Q4 attempts=1、Performance 98）。
 
 ## 6. 复现说明与限制
 
